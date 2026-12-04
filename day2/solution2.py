@@ -12,5 +12,5 @@ colour_dict = {
 
 data = list(data)
 print(len(data))
-distance = len(data) * 6 - 5 - 1
+distance = len(data) * 6 - 5
 print(distance)
